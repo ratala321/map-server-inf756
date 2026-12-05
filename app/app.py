@@ -5,4 +5,15 @@ app = Flask(__name__)
 
 @app.route("/")
 def index():
-  return jsonify({"key": "value"}), 200
+  return jsonify("""[
+    {
+      "id": 201,
+      "name": "sample",
+      "gridConfig": { "width": 3, "height": 3 },
+      "tiles": [
+        0, 0, 0,
+        0, 0, 0,
+        0, 0, 0
+      ]
+    }
+  ]"""), 200
