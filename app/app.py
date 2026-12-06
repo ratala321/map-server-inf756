@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def index():
-  return jsonify("""[
+  return jsonify([
     {
       "id": 201,
       "name": "sample",
@@ -16,4 +16,4 @@ def index():
         0, 0, 0
       ]
     }
-  ]"""), 200
+  ]), 200
